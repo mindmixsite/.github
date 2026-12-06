@@ -72,7 +72,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 ## 📦 Open-source projects
 
 <!-- REPOS:START -->
-_The list updates automatically once a day._
+_Open-source projects are coming soon — the list updates automatically._
 <!-- REPOS:END -->
 
 ## 🚀 Visit the site
