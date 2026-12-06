@@ -250,7 +250,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 ## 📦 Open-source · Відкриті проєкти · Открытые проекты
 
 <!-- REPOS:START -->
-_The list updates automatically once a day._
+_Coming soon · Незабаром · Скоро — the list updates automatically._
 <!-- REPOS:END -->
 
 ## 🚀 mindmix.site
