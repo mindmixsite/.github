@@ -12,7 +12,7 @@
   <a href="https://mindmix.site"><img src="https://img.shields.io/badge/site-mindmix.site-ec4899?style=flat-square" alt="Site: mindmix.site"></a>
 </p>
 
-<p align="center"><b>🌐 <a href="#en">English</a> · <a href="#uk">Українська</a> · <a href="#ru">Русский</a></b></p>
+<p align="center"><b>🌐 <a href="#user-content-en">English</a> · <a href="#user-content-uk">Українська</a> · <a href="#user-content-ru">Русский</a></b></p>
 
 <!-- ═════════════════════════════ ENGLISH ═════════════════════════════ -->
 
@@ -20,7 +20,7 @@
 
 ## 🇬🇧 English
 
-<sub>🌐 <b>English</b> · <a href="#uk">Українська</a> · <a href="#ru">Русский</a></sub>
+<sub>🌐 <b>English</b> · <a href="#user-content-uk">Українська</a> · <a href="#user-content-ru">Русский</a></sub>
 
 ### 👋 About
 
@@ -97,7 +97,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 
 ## 🇺🇦 Українська
 
-<sub>🌐 <a href="#en">English</a> · <b>Українська</b> · <a href="#ru">Русский</a></sub>
+<sub>🌐 <a href="#user-content-en">English</a> · <b>Українська</b> · <a href="#user-content-ru">Русский</a></sub>
 
 ### 👋 Про мене
 
@@ -174,7 +174,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 
 ## 🌐 Русский
 
-<sub>🌐 <a href="#en">English</a> · <a href="#uk">Українська</a> · <b>Русский</b></sub>
+<sub>🌐 <a href="#user-content-en">English</a> · <a href="#user-content-uk">Українська</a> · <b>Русский</b></sub>
 
 ### 👋 Обо мне
 
@@ -250,7 +250,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 ## 📦 Open-source · Відкриті проєкти · Открытые проекты
 
 <!-- REPOS:START -->
-_Coming soon · Незабаром · Скоро — the list updates automatically._
+_The list updates automatically once a day._
 <!-- REPOS:END -->
 
 ## 🚀 mindmix.site
