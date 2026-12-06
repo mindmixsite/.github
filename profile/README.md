@@ -18,7 +18,7 @@
 
 <a id="en"></a>
 
-## 🇬🇧 English
+## English
 
 <sub>🌐 <b>English</b> · <a href="#user-content-uk">Українська</a> · <a href="#user-content-ru">Русский</a></sub>
 
@@ -68,11 +68,11 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
     <td>
       <img src="https://skillicons.dev/icons?i=html,js" alt="HTML5, JavaScript" height="48">&nbsp;
       <img src="https://img.shields.io/badge/Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Canvas">
-      <img src="https://img.shields.io/badge/🔫_Shooters_&_arcade-EF4444?style=for-the-badge" alt="Shooters and arcade">
-      <img src="https://img.shields.io/badge/♟_Board_&_card-8B5CF6?style=for-the-badge" alt="Board and card games">
-      <img src="https://img.shields.io/badge/🧩_Puzzles-0EA5E9?style=for-the-badge" alt="Puzzles">
-      <img src="https://img.shields.io/badge/❓_Quizzes_&_strategy-F59E0B?style=for-the-badge" alt="Quizzes and strategy">
-      <img src="https://img.shields.io/badge/🏎_Racing-22C55E?style=for-the-badge" alt="Racing">
+      <img src="https://img.shields.io/badge/Shooters_&_arcade-EF4444?style=for-the-badge" alt="Shooters and arcade">
+      <img src="https://img.shields.io/badge/Board_&_card-8B5CF6?style=for-the-badge" alt="Board and card games">
+      <img src="https://img.shields.io/badge/Puzzles-0EA5E9?style=for-the-badge" alt="Puzzles">
+      <img src="https://img.shields.io/badge/Quizzes_&_strategy-F59E0B?style=for-the-badge" alt="Quizzes and strategy">
+      <img src="https://img.shields.io/badge/Racing-22C55E?style=for-the-badge" alt="Racing">
     </td>
   </tr>
   <tr>
@@ -95,7 +95,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 
 <a id="uk"></a>
 
-## 🇺🇦 Українська
+## Українська
 
 <sub>🌐 <a href="#user-content-en">English</a> · <b>Українська</b> · <a href="#user-content-ru">Русский</a></sub>
 
@@ -145,11 +145,11 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
     <td>
       <img src="https://skillicons.dev/icons?i=html,js" alt="HTML5, JavaScript" height="48">&nbsp;
       <img src="https://img.shields.io/badge/Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Canvas">
-      <img src="https://img.shields.io/badge/🔫_Шутери_й_аркади-EF4444?style=for-the-badge" alt="Шутери й аркади">
-      <img src="https://img.shields.io/badge/♟_Настільні_й_карткові-8B5CF6?style=for-the-badge" alt="Настільні й карткові">
-      <img src="https://img.shields.io/badge/🧩_Головоломки-0EA5E9?style=for-the-badge" alt="Головоломки">
-      <img src="https://img.shields.io/badge/❓_Вікторини_й_стратегії-F59E0B?style=for-the-badge" alt="Вікторини й стратегії">
-      <img src="https://img.shields.io/badge/🏎_Перегони-22C55E?style=for-the-badge" alt="Перегони">
+      <img src="https://img.shields.io/badge/Шутери_й_аркади-EF4444?style=for-the-badge" alt="Шутери й аркади">
+      <img src="https://img.shields.io/badge/Настільні_й_карткові-8B5CF6?style=for-the-badge" alt="Настільні й карткові">
+      <img src="https://img.shields.io/badge/Головоломки-0EA5E9?style=for-the-badge" alt="Головоломки">
+      <img src="https://img.shields.io/badge/Вікторини_й_стратегії-F59E0B?style=for-the-badge" alt="Вікторини й стратегії">
+      <img src="https://img.shields.io/badge/Перегони-22C55E?style=for-the-badge" alt="Перегони">
     </td>
   </tr>
   <tr>
@@ -172,7 +172,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 
 <a id="ru"></a>
 
-## 🌐 Русский
+## Русский
 
 <sub>🌐 <a href="#user-content-en">English</a> · <a href="#user-content-uk">Українська</a> · <b>Русский</b></sub>
 
@@ -222,11 +222,11 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
     <td>
       <img src="https://skillicons.dev/icons?i=html,js" alt="HTML5, JavaScript" height="48">&nbsp;
       <img src="https://img.shields.io/badge/Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Canvas">
-      <img src="https://img.shields.io/badge/🔫_Шутеры_и_аркады-EF4444?style=for-the-badge" alt="Шутеры и аркады">
-      <img src="https://img.shields.io/badge/♟_Настольные_и_карточные-8B5CF6?style=for-the-badge" alt="Настольные и карточные">
-      <img src="https://img.shields.io/badge/🧩_Головоломки-0EA5E9?style=for-the-badge" alt="Головоломки">
-      <img src="https://img.shields.io/badge/❓_Викторины_и_стратегии-F59E0B?style=for-the-badge" alt="Викторины и стратегии">
-      <img src="https://img.shields.io/badge/🏎_Гонки-22C55E?style=for-the-badge" alt="Гонки">
+      <img src="https://img.shields.io/badge/Шутеры_и_аркады-EF4444?style=for-the-badge" alt="Шутеры и аркады">
+      <img src="https://img.shields.io/badge/Настольные_и_карточные-8B5CF6?style=for-the-badge" alt="Настольные и карточные">
+      <img src="https://img.shields.io/badge/Головоломки-0EA5E9?style=for-the-badge" alt="Головоломки">
+      <img src="https://img.shields.io/badge/Викторины_и_стратегии-F59E0B?style=for-the-badge" alt="Викторины и стратегии">
+      <img src="https://img.shields.io/badge/Гонки-22C55E?style=for-the-badge" alt="Гонки">
     </td>
   </tr>
   <tr>
@@ -250,7 +250,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 ## 📦 Open-source · Відкриті проєкти · Открытые проекты
 
 <!-- REPOS:START -->
-_Coming soon · Незабаром · Скоро — the list updates automatically._
+_The list updates automatically once a day._
 <!-- REPOS:END -->
 
 ## 🚀 mindmix.site
