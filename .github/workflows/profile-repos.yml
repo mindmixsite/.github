@@ -1,0 +1,81 @@
+# Список открытых репозиториев в README организации (profile/README.md, между метками REPOS:START и REPOS:END).
+# Раз в сутки, после правки README и по кнопке «Run workflow». Чужих сервисов нет — только API GitHub и встроенный токен.
+# В репозитории .github этот файл лежит по пути .github/workflows/profile-repos.yml
+name: Update repo list
+
+on:
+  schedule:
+    - cron: '17 4 * * *'          # каждый день в 04:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['profile/README.md', '.github/workflows/profile-repos.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-repos
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the list
+        uses: actions/github-script@v7
+        env:
+          # Через запятую: организации и/или личные аккаунты, чьи открытые репозитории показывать
+          ACCOUNTS: mindmixsite
+          # Не показывать (через запятую)
+          SKIP: .github
+        with:
+          script: |
+            const fs = require('fs');
+            const file = 'profile/README.md';
+            const accounts = process.env.ACCOUNTS.split(',').map(s => s.trim()).filter(Boolean);
+            const skip = new Set(process.env.SKIP.split(',').map(s => s.trim().toLowerCase()).filter(Boolean));
+            const repos = [];
+            for (const login of accounts) {
+              const { data: acc } = await github.rest.users.getByUsername({ username: login });
+              const list = acc.type === 'Organization'
+                ? await github.paginate(github.rest.repos.listForOrg, { org: login, type: 'public', per_page: 100 })
+                : await github.paginate(github.rest.repos.listForUser, { username: login, type: 'owner', per_page: 100 });
+              repos.push(...list.filter(r => !r.private && !r.fork && !r.archived && !skip.has(r.name.toLowerCase())));
+            }
+            repos.sort((a, b) => (b.stargazers_count - a.stargazers_count) || (new Date(b.pushed_at) - new Date(a.pushed_at)));
+
+            const esc = s => String(s ?? '').replace(/\|/g, '\\|').replace(/[<>]/g, '').replace(/\s+/g, ' ').trim();
+            const date = d => new Date(d).toISOString().slice(0, 10);
+            const lang = l => l ? `\`${esc(l)}\`` : '—';
+            let md;
+            if (!repos.length) {
+              md = '_Open-source projects are coming soon — the list updates automatically._';
+            } else {
+              md = [
+                '| Project | Description | Language | ★ | Updated |',
+                '|---|---|---|:---:|:---:|',
+                ...repos.map(r => `| [**${esc(r.name)}**](${r.html_url})${r.homepage ? ` · [demo](${r.homepage})` : ''} | ${esc(r.description) || '—'} | ${lang(r.language)} | ${r.stargazers_count} | ${date(r.pushed_at)} |`),
+                '',
+                `<sub>${repos.length} public ${repos.length === 1 ? 'repository' : 'repositories'} · updated automatically every day</sub>`,
+              ].join('\n');
+            }
+
+            const src = fs.readFileSync(file, 'utf8');
+            const re = /(<!-- REPOS:START -->)[\s\S]*?(<!-- REPOS:END -->)/;
+            if (!re.test(src)) { core.setFailed('README: метки REPOS:START / REPOS:END не найдены'); return; }
+            const out = src.replace(re, `$1\n${md}\n$2`);
+            if (out === src) { core.info('Без изменений'); return; }
+            fs.writeFileSync(file, out);
+            core.exportVariable('CHANGED', '1');
+
+      - name: Commit
+        if: env.CHANGED == '1'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile/README.md
+          git commit -m 'Update repo list'
+          git push

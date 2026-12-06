@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="64" viewBox="0 0 320 64" role="img" aria-label="Visit mindmix.site">
+<title>Visit mindmix.site</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="c"><rect width="320" height="64" rx="16"/></clipPath>
+</defs>
+<style>
+  @keyframes shine{0%,60%{transform:translateX(-140px)}100%{transform:translateX(360px)}}
+  @keyframes nudge{0%,70%,100%{transform:translateX(0)}80%{transform:translateX(5px)}}
+  .shine{animation:shine 3.5s ease-in-out infinite}
+  .arrow{animation:nudge 3.5s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){.shine,.arrow{animation:none}.shine{opacity:0}}
+</style>
+<g clip-path="url(#c)">
+  <rect width="320" height="64" fill="url(#bg)"/>
+  <rect class="shine" x="0" y="0" width="90" height="64" fill="url(#shine)" transform="skewX(-20)"/>
+</g>
+<g transform="translate(16 14) scale(.5625)" fill="none" stroke="#fff" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 9.5C26 6.5 19.5 7.5 17.5 12C12 12 8 16.5 9 22C5 24.5 4.5 31.5 8.5 34.5C6.5 40 9.5 45.5 15 46.5C16 52 22 55 27 52.5C28.5 55 30 55 30 53.5V9.5Z"/><path d="M34 9.5C38 6.5 44.5 7.5 46.5 12C52 12 56 16.5 55 22C59 24.5 59.5 31.5 55.5 34.5C57.5 40 54.5 45.5 49 46.5C48 52 42 55 37 52.5C35.5 55 34 55 34 53.5V9.5Z"/><path d="M17.5 12C18.5 16 21.5 17.5 25 17M9 22C12.5 21 15.5 23 16.5 26.5M8.5 34.5C12 33 16 34.5 17.5 38M15 46.5C16.5 43 20 42 23 43M30 26C25.5 26 22 28.5 22 32"/><path d="M46.5 12C45.5 16 42.5 17.5 39 17M55 22C51.5 21 48.5 23 47.5 26.5M55.5 34.5C52 33 48 34.5 46.5 38M49 46.5C47.5 43 44 42 41 43M34 26C38.5 26 42 28.5 42 32"/>
+</g>
+<text x="66" y="30" fill="#fff" font-family="Inter,'Segoe UI',Roboto,Arial,sans-serif" font-size="21" font-weight="800">mindmix.site</text>
+<text x="66" y="48" fill="#dbeafe" font-family="Inter,'Segoe UI',Roboto,Arial,sans-serif" font-size="12.5" font-weight="500">Blog · Portfolio · Tools</text>
+<g class="arrow" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M268 32h28M284 20l12 12-12 12"/></g>
+</svg>
