@@ -52,7 +52,7 @@ jobs:
             const lang = l => l ? `\`${esc(l)}\`` : '—';
             let md;
             if (!repos.length) {
-              md = '_Open-source projects are coming soon — the list updates automatically._';
+              md = '_Coming soon · Незабаром · Скоро — the list updates automatically._';
             } else {
               md = [
                 '| Project | Description | Language | ★ | Updated |',
