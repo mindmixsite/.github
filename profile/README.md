@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mindmix.site">
-    <img src="https://raw.githubusercontent.com/mindmixsite/.github/main/profile/hero.svg" width="100%" alt="mindmix — retro shooting gallery: TypeScript, JavaScript, Python, PHP, SQL, Solidity, MQL5 / Pine">
+    <img src="https://raw.githubusercontent.com/mindmixsite/.github/main/profile/hero.svg" width="100%" alt="MindMix — retro shooting gallery: TypeScript, JavaScript, Python, PHP, SQL, Solidity, MQL5 / Pine">
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ### 👋 About
 
-Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and portfolio: articles about web development, AI and tools, plus the projects I build for clients.
+Hi, I'm **Igor** — a web developer since 2013. **MindMix** is my blog and portfolio: articles about web development, AI and tools, plus the projects I build for clients.
 
 - 🌐 **Websites** — landing pages, business sites and blogs, WordPress and online stores, redesign and support
 - 🔌 **Integrations** — payments, CRM, product feeds, GA4 and GTM, website forms straight to Telegram
@@ -101,7 +101,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 
 ### 👋 Про мене
 
-Привіт, я **Ігор** — веброзробник з 2013 року. **mindmix** — мій блог і портфоліо: статті про веброзробку, AI та інструменти, а також проєкти, які я роблю для замовників.
+Привіт, я **Ігор** — веброзробник з 2013 року. **MindMix** — мій блог і портфоліо: статті про веброзробку, AI та інструменти, а також проєкти, які я роблю для замовників.
 
 - 🌐 **Сайти** — лендинги, сайти-візитки й блоги, WordPress та інтернет-магазини, редизайн і підтримка
 - 🔌 **Інтеграції** — онлайн-оплата, CRM, товарні фіди, GA4 і GTM, заявки з сайту одразу в Telegram
@@ -178,7 +178,7 @@ Hi, I'm **Igor** — a web developer since 2013. **mindmix** is my blog and port
 
 ### 👋 Обо мне
 
-Привет, я **Игорь** — веб-разработчик с 2013 года. **mindmix** — мой блог и портфолио: статьи о веб-разработке, AI и инструментах, а также проекты, которые я делаю для заказчиков.
+Привет, я **Игорь** — веб-разработчик с 2013 года. **MindMix** — мой блог и портфолио: статьи о веб-разработке, AI и инструментах, а также проекты, которые я делаю для заказчиков.
 
 - 🌐 **Сайты** — лендинги, сайты-визитки и блоги, WordPress и интернет-магазины, редизайн и поддержка
 - 🔌 **Интеграции** — онлайн-оплата, CRM, товарные фиды, GA4 и GTM, заявки с сайта сразу в Telegram
