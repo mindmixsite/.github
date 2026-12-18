@@ -258,7 +258,7 @@ Hi, I'm **Igor** — a web developer since 2013. **MindMix** is my blog and port
 | [**btc-liquidation**](https://github.com/mindmixsite/btc-liquidation) | A real-time BTCUSDT perpetual chart with every liquidation drawn as a bubble at its exact price and time, sized by its value in USDT. | `TypeScript` | 0 | 2026-10-26 |
 | [**wallet-graph**](https://github.com/mindmixsite/wallet-graph) | This is crypto wallet graph | `TypeScript` | 0 | 2026-10-16 |
 | [**p2p-scanner-dex-cex**](https://github.com/mindmixsite/p2p-scanner-dex-cex) · [demo](https://p2p-scanner-dex-cex.vercel.app) | — | `TypeScript` | 0 | 2026-10-13 |
-| [**youtube-analyzer**](https://github.com/mindmixsite/youtube-analyzer) | — | `TypeScript` | 0 | 2026-10-13 |
+| [**youtube-analyzer**](https://github.com/mindmixsite/youtube-analyzer) · [demo](https://youtube-analyzer-nine-hazel.vercel.app/) | YouTube Analyzer | `TypeScript` | 0 | 2026-10-13 |
 | [**crypto-orderbook**](https://github.com/mindmixsite/crypto-orderbook) · [demo](https://crypto-orderbook-sandy.vercel.app) | This is Real-time order book for crypto | `TypeScript` | 0 | 2026-10-13 |
 
 <sub>8 public repositories · updated automatically every day</sub>
