@@ -253,12 +253,12 @@ Hi, I'm **Igor** — a web developer since 2013. **MindMix** is my blog and port
 | Project | Description | Language | ★ | Updated |
 |---|---|---|:---:|:---:|
 | [**crypto-orderbook**](https://github.com/mindmixsite/crypto-orderbook) · [demo](https://crypto-orderbook-sandy.vercel.app) | This is Real-time order book for crypto | `TypeScript` | 0 | 2026-12-22 |
-| [**p2p-scanner-dex-cex**](https://github.com/mindmixsite/p2p-scanner-dex-cex) · [demo](https://p2p-scanner-dex-cex.vercel.app) | A scanner for price gaps between Gate.io and DEX pools, accounting for fees, gas and slippage. | `TypeScript` | 0 | 2026-12-22 |
-| [**youtube-analyzer**](https://github.com/mindmixsite/youtube-analyzer) · [demo](https://youtube-analyzer-nine-hazel.vercel.app/) | YouTube Analyzer | `TypeScript` | 0 | 2026-12-21 |
-| [**wallet-graph**](https://github.com/mindmixsite/wallet-graph) | This is crypto wallet graph | `TypeScript` | 0 | 2026-12-21 |
+| [**p2p-scanner-dex-cex**](https://github.com/mindmixsite/p2p-scanner-dex-cex) · [demo](https://p2p-scanner-dex-cex.vercel.app) | P2P Scanner - A scanner for price gaps between Gate.io and DEX pools, accounting for fees, gas and slippage. | `TypeScript` | 0 | 2026-12-22 |
+| [**youtube-analyzer**](https://github.com/mindmixsite/youtube-analyzer) · [demo](https://youtube-analyzer-nine-hazel.vercel.app/) | YouTube Analyzer - YouTube channel analysis by link with Excel export | `TypeScript` | 0 | 2026-12-21 |
+| [**wallet-graph**](https://github.com/mindmixsite/wallet-graph) · [demo](https://mindmix.site/en/portfolio/wallet-graph/) | Wallet Graph - Ethereum transaction graph and wallet clustering | `TypeScript` | 0 | 2026-12-21 |
 | [**game_last_bridge**](https://github.com/mindmixsite/game_last_bridge) · [demo](https://mindmix.site/en/game/) | The Last Bridge Game - An arcade zombie shooter in a single HTML file: no install, no libraries, on phone and desktop, with music synthesized by the game itself. | `HTML` | 0 | 2026-12-15 |
-| [**strategy_analizatorb_tw**](https://github.com/mindmixsite/strategy_analizatorb_tw) | — | `Python` | 0 | 2026-10-29 |
-| [**indicator_boxinside_tw**](https://github.com/mindmixsite/indicator_boxinside_tw) | — | — | 0 | 2026-10-28 |
+| [**strategy_analizatorb_tw**](https://github.com/mindmixsite/strategy_analizatorb_tw) · [demo](https://mindmix.site/en/portfolio/analizatorb/) | AnalizatorB - buy-the-dip TradingView strategy in Pine Script | `Python` | 0 | 2026-10-29 |
+| [**indicator_boxinside_tw**](https://github.com/mindmixsite/indicator_boxinside_tw) · [demo](https://mindmix.site/en/portfolio/boxinside/) | BoxInside - volume profile for every candle in TradingView | — | 0 | 2026-10-28 |
 | [**btc-liquidation**](https://github.com/mindmixsite/btc-liquidation) | A real-time BTCUSDT perpetual chart with every liquidation drawn as a bubble at its exact price and time, sized by its value in USDT. | `TypeScript` | 0 | 2026-10-26 |
 
 <sub>8 public repositories · updated automatically every day</sub>
